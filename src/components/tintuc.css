@@ -1,0 +1,39 @@
+.tin-tuc-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.tin-tuc-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.tin-tuc-card {
+  display: flex;
+  background: rgb(14, 13, 13);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.tin-tuc-card:hover {
+  transform: translateY(-5px);
+}
+
+.tin-tuc-image {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.tin-tuc-content {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
